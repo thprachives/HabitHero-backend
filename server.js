@@ -7,7 +7,7 @@ app.use(express.json());
 app.use(cors());
 
 // Replace with your real MongoDB URI
-mongoose.connect("mongodb+srv://prachiv1611_db_user:fZ2fyunY8ovILTFB@cluster0.18olh1e.mongodb.net")
+mongoose.connect("MONGODB_URI")
   .then(() => console.log("MongoDB Connected"))
   .catch(err => console.log(err));
 
